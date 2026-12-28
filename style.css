@@ -142,3 +142,16 @@ footer .links { display: flex; flex-wrap: wrap; gap: 16px; margin-inline-start: 
   .credits dl { grid-template-columns: 1fr; }
   section { padding: 60px 0; }
 }
+
+/* Join the test */
+.join { background: linear-gradient(180deg, rgba(242,182,50,.08), transparent 70%); }
+.join-lede { max-width: 60ch; color: var(--ink2); }
+.steps { list-style: none; counter-reset: step; padding: 0; margin: 28px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.steps li { counter-increment: step; position: relative; padding: 28px 24px 24px; border: 1px solid var(--line); border-radius: 22px; display: flex; flex-direction: column; align-items: flex-start; }
+.steps li::before { content: counter(step); display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--gold); color: var(--night); font-weight: 800; font-size: 20px; margin-bottom: 14px; }
+.steps h3 { margin: 0 0 6px; }
+.steps p { margin: 0 0 18px; color: var(--ink2); flex: 1; }
+.btn.ghost-dark { border: 2px solid var(--gold); color: var(--ink); background: transparent; }
+.join-foot { margin-top: 22px; max-width: 70ch; color: var(--ink2); font-size: 15px; }
+.join-foot a { color: var(--gold); }
+@media (max-width: 860px) { .steps { grid-template-columns: 1fr; } }
